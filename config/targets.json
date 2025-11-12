@@ -1,0 +1,16 @@
+{
+  "targets": [
+    {
+      "username": "VIP",
+      "drop_time": "2025-11-21T16:10:47",
+      "priority": 1,
+      "enabled": true
+    },
+    {
+      "username": "Example",
+      "drop_time": "2025-12-01T12:00:00",
+      "priority": 2,
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "client_id": "54fd49e4-2103-4044-9603-2b028c814ec3"
+  },
+  "sniper": {
+    "early_offset_seconds": 10,
+    "max_attempts": 100,
+    "attempt_delay_ms": 10,
+    "thread_count": 5
+  },
+  "network": {
+    "timeout": 5,
+    "use_http2": true,
+    "retry_failed": true
+  },
+  "logging": {
+    "level": "INFO",
+    "save_to_file": true,
+    "log_directory": "logs"
+  }
+}
